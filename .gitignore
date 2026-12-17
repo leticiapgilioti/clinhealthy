@@ -1,0 +1,14 @@
+# Arquivos gerados na compilação (não vão pro GitHub)
+target/
+build/
+dist/
+*.class
+*.jar
+*.war
+nbproject/private/
+.idea/
+.vscode/
+.DS_Store
+# Arquivos com senhas e configurações locais
+.env
+*.properties.local
