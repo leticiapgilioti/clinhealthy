@@ -36,13 +36,6 @@ O script `src/java/br/com/clinhealthy2/utils/banco.sql` cria as tabelas com os r
 - **N:N** cliente ↔ plano
 - presença ligada a cliente e turma
 
-## ▶️ Como rodar
-1. Instale o **JDK 17+**, o **PostgreSQL**, o **Apache Tomcat** e o **NetBeans**
-2. Crie um banco chamado `sistemaclinhealthy` e rode o `banco.sql`
-3. Configure as variáveis de ambiente com o usuário e a senha do seu PostgreSQL:
-   - `DB_USUARIO` (padrão: `postgres`)
-   - `DB_SENHA`
-4. Abra o projeto no NetBeans, adicione o driver do PostgreSQL e o JSTL nas bibliotecas e rode no Tomcat
 
 ## 👩‍💻 Autora
 Feito por **Letícia** — [GitHub](https://github.com/leticiapgilioti)
