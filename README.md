@@ -19,23 +19,8 @@ Sistema web para gestão de uma clínica de **natação, hidroginástica, pilate
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 
-## 🗂️ Organização (padrão MVC + DAO)
-```
-src/java/br/com/clinhealthy2/
-├── model/       → classes de dados (Cliente, Plano, Turma, Pagamento...)
-├── dao/         → acesso ao banco (ClienteDAO, PlanoDAO...)
-├── controller/  → Servlets de cada cadastro (listar, cadastrar, carregar, excluir)
-├── filter/      → filtro de requisições
-└── utils/       → conexão com o banco, validação de CPF e script banco.sql
-web/             → páginas JSP, CSS e JavaScript
-```
-
 ## 🗄️ Banco de dados
 O script `src/java/br/com/clinhealthy2/utils/banco.sql` cria as tabelas com os relacionamentos comentados:
 - **1:N** modalidade → plano, modalidade → turma
 - **N:N** cliente ↔ plano
 - presença ligada a cliente e turma
-
-
-## 👩‍💻 Autora
-Feito por **Letícia** — [GitHub](https://github.com/leticiapgilioti)
